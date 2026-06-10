@@ -1,0 +1,126 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #ff0000, #8b0000);
+    padding: 20px;
+}
+
+.pokedex {
+    width: 100%;
+    max-width: 400px;
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+    text-align: center;
+}
+
+h1 {
+    color: #e53935;
+    margin-bottom: 20px;
+    font-size: 2em;
+}
+
+.search {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+input {
+    flex: 1;
+    padding: 12px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    font-size: 1em;
+    transition: border-color 0.3s;
+}
+
+input:focus {
+    outline: none;
+    border-color: #e53935;
+}
+
+button {
+    background: #e53935;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background: #c62828;
+}
+
+button:active {
+    transform: scale(0.98);
+}
+
+.card {
+    margin-top: 20px;
+    animation: slideIn 0.3s ease-in-out;
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.card img {
+    width: 220px;
+    height: 220px;
+    object-fit: contain;
+}
+
+.card h2 {
+    margin: 15px 0;
+    text-transform: capitalize;
+    color: #333;
+}
+
+.tipos {
+    margin: 15px 0;
+}
+
+.tipo {
+    display: inline-block;
+    background: #ff5252;
+    color: white;
+    padding: 8px 12px;
+    border-radius: 20px;
+    margin: 5px;
+    font-weight: bold;
+    text-transform: capitalize;
+}
+
+.info {
+    text-align: left;
+    background: #f5f5f5;
+    padding: 15px;
+    border-radius: 10px;
+    margin-top: 15px;
+}
+
+.info p {
+    margin: 8px 0;
+    color: #333;
+}
